@@ -1,0 +1,14 @@
+aws_region  = "eu-central-1"
+environment = "dev"
+
+# Cost controls: enable these for production resilience/connectivity as needed.
+enable_nat_gateway = false
+database_multi_az  = false
+
+# Keep deletion protection enabled unless performing an intentional teardown.
+database_deletion_protection = true
+
+tags = {
+  Owner      = "data-platform"
+  Repository = "ReviseFlow"
+}

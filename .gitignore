@@ -1,0 +1,67 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.coverage
+.coverage.*
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.tox/
+.venv/
+venv/
+htmlcov/
+
+# JavaScript / TypeScript
+node_modules/
+dist/
+build/
+coverage/
+.eslintcache
+*.tsbuildinfo
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local data and generated artifacts
+.local/
+data/
+uploads/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Terraform
+**/.terraform/*
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Test and tooling caches
+.cache/
+.tmp/
+tmp/

@@ -1,0 +1,8 @@
+customer_id,full_name,email,signup_date,plan,monthly_spend,country,active
+C-1001,Ada Lovelace,ADA@EXAMPLE.COM,2025-01-14,Pro,129.00,GB,true
+C-1002,  Grace Hopper  ,grace@example.com,2025-02-30,Enterprise,"2,490.00",US,true
+C-1003,Linus Torvalds,linus@example.com,2025-03-18,Basic,-12.50,FI,yes
+C-1004,Margaret Hamilton,MARGARET@EXAMPLE.COM,03/21/2025,Pro,189.00,US,TRUE
+C-1005,Barbara Liskov,,2025-04-02,Basic,49.00,US,false
+C-1006,Edsger Dijkstra,edsger@example.com,2025-04-11,Premium,99999,NL,true
+C-1007,Donald Knuth,donald@example.com,2025-04-22,Pro, 129.00 ,USA,1
