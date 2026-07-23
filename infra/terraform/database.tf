@@ -55,11 +55,11 @@ resource "aws_db_instance" "postgres" {
   backup_window           = "02:00-03:00"
   maintenance_window      = "sun:03:30-sun:04:30"
 
-  auto_minor_version_upgrade           = true
-  deletion_protection                  = var.database_deletion_protection
-  iam_database_authentication_enabled  = true
-  copy_tags_to_snapshot                = true
-  enabled_cloudwatch_logs_exports      = ["postgresql", "upgrade"]
+  auto_minor_version_upgrade          = true
+  deletion_protection                 = var.database_deletion_protection
+  iam_database_authentication_enabled = true
+  copy_tags_to_snapshot               = true
+  enabled_cloudwatch_logs_exports     = ["postgresql", "upgrade"]
 
   skip_final_snapshot       = false
   final_snapshot_identifier = "${local.name}-final-${random_id.final_snapshot_suffix.hex}"

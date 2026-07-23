@@ -37,8 +37,8 @@ coverage/
 
 # Local data and generated artifacts
 .local/
-data/
-uploads/
+/data/
+/uploads/
 *.db
 *.sqlite
 *.sqlite3
